@@ -1,0 +1,17 @@
+{
+  "name": "zuromotion",
+  "version": "0.1.0",
+  "description": "Universal agent-skill suite for professional video: animated shorts, motion graphics, voiceover, synced captions, cinematic camera and QA. Works with Remotion and AI video agents.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs",
+    "test": "node --test",
+    "check": "npm run validate && npm test",
+    "install:claude": "node scripts/install.mjs --agent claude",
+    "install:antigravity": "node scripts/install.mjs --agent antigravity"
+  },
+  "keywords": ["agent-skills", "skill-md", "remotion", "video", "motion-graphics", "captions", "voiceover", "claude-code", "antigravity", "muse"]
+}
